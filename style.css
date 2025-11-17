@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #1a48a5;
+    color: white;
+}
+
+#cabecalho{
+    text-align: center;
+    background-color: #1a48a5;
+    display: flex;
+    gap: 15px;
+}
+
+#cabecalho nav{
+    margin-top: 10px;
+    display: inline;
+}
+
+#cabecalho nav ul{
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+#cabecalho nav ul a{
+    font-size: 15px;
+}
+
+#logoFIEMG{
+    width: 100px;
+    height: auto;
+}
+
+ul{
+    list-style-type: none;
+    margin-bottom: 15px;
+}
+
+ul button{
+    border: none;
+    background: none;
+}
+
+.menu{
+    color: white;
+    text-decoration: none;
+}
+
+.imagem{
+    text-align: center;
+}
+
+#contatos{
+    text-align: center;
+    margin-top: 15px;
+}
+
+#sobre{
+    text-align: center;
+    margin-top: 15px;
+}
+
+#sobre h2{
+    margin-bottom: 10px;
+}
+
+#instituicoes{
+    margin-top: 15px;
+}
+
+#instituicoes h2{
+    margin-bottom: 10px;
+}
+
+#instituicoes h3{
+    margin-bottom: 5px;
+}
+
+#instituicoes p{
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+#duvidas h2{
+    margin-bottom: 10px;
+}
+
+#duvidas h3{
+    margin-bottom: 5px;
+}
+
+#duvidas p{
+    margin-bottom: 15px;
+}
+
+#footerInicial{
+    text-align: center;
+}
+
+#footerContatos{
+    text-align: center;
+    margin-top: 420px;
+}
+
+#footerSobreNos{
+    text-align: center;
+    margin-top: 430px;
+}
+
+#footerDuvidas{
+    text-align: center;
+    margin-top: 40px;
+}
+
+#footerInstituicoes{
+    text-align: center;
+    margin-top: 285px;
+}
